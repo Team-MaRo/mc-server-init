@@ -27,11 +27,11 @@ jobs:
       matrix:
         include:
           - arch: amd64
-            runner: ubuntu-24.04
+            runner: ubuntu-latest
             nix_system: x86_64-linux
             interpreter: /lib64/ld-linux-x86-64.so.2
           - arch: arm64
-            runner: ubuntu-24.04-arm
+            runner: ubuntu-26.04-arm
             nix_system: aarch64-linux
             interpreter: /lib/ld-linux-aarch64.so.1
     runs-on: ${{ matrix.runner }}
