@@ -2,7 +2,7 @@
   description = "mc-server-init — tiny PID-1 init for Minecraft server containers (PTY console, named-pipe injection, graceful stop)";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
   };
 
   outputs = { self, nixpkgs }:
